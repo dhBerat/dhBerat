@@ -1,4 +1,11 @@
-## 
+## <div align="center">
+  <h1>@KULLANICI_ADIN</h1>
+</div>
+
+```text
+Name:        Hasan Berat Çetin
+University:  Ankara Bilim Üniversitesi - Computer Engineering (1/4)
+Location:    Ankara, Türkiye
 
 <!--
 **dhEudora/dhEudora** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
