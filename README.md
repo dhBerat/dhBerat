@@ -1,5 +1,5 @@
 ## <div align="center">
-  <h1>@dhberat</h1>
+  <h1>@dhBerat</h1>
 </div>
 
 ```text
