@@ -1,5 +1,5 @@
 ## <div align="center">
-  <h1>@KULLANICI_ADIN</h1>
+  <h1>@dhEudora</h1>
 </div>
 
 ```text
